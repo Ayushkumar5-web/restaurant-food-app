@@ -280,7 +280,7 @@ POST /api/v1/food/orderStatus/:id
 ### Clone Repository
 
 ```bash
-git clone https://github.com/nagrajnag2004/restaurant-food-app.git
+git clone https://github.com/Ayushkumar5-web/restaurant-food-app.git
 ```
 
 ### Navigate to Project Directory
@@ -365,19 +365,19 @@ Through this project, I gained practical experience in:
 
 ## 👨‍💻 Author
 
-### Nagraj Nag
+### Ayush Kumar
 
-B.Tech Computer Science & Engineering
+B.Tech Electronics and Communication Engineering
 
 📧 Open to Software Development, Backend Development, and Full-Stack Opportunities.
 
 ### Connect With Me
 
 GitHub:
-https://github.com/nagrajnag2004
+https://github.com/Ayushkumar5-web
 
 LinkedIn:
-https://www.linkedin.com/in/nagraj-nag-b66459272
+https://www.linkedin.com/in/ayush-kumar-b75a83292
 
 ---
 
